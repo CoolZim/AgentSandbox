@@ -36,4 +36,12 @@ We utilize **Docker-CE** and **docker-compose** directly to mimic a production L
 * **C# Dev Kit**: Official Microsoft extension for .NET 10 support.
 * **Angular Language Service**: For intelligent frontend tooling.
 
+### 5. Gemini Code Assist Integration
+* Install Gemini Code Assist in VS Code by Google Cloud.
+* Click the Gemini icon (sparkle) in the Activity Bar.
+* Login to Google using your Google account.
+* Bottom status bar, click Gemini Code Assist: <project name> or No Project
+* Select the active Google Cloud project from the list.
+* Status bar should display Gemini Code Assist: Active.
+
 ---
